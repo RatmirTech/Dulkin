@@ -1,0 +1,19 @@
+[package]
+name = "dulkin-client"
+version.workspace = true
+edition.workspace = true
+description = "Dulkin client: NAT traversal and the packet switch behind the virtual interface"
+
+[dependencies]
+dulkin-crypto.workspace = true
+dulkin-proto.workspace = true
+dulkin-tun.workspace = true
+rand.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+dulkin-server.workspace = true
+tracing-subscriber.workspace = true

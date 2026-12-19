@@ -1,0 +1,17 @@
+[package]
+name = "dulkin-tun"
+version.workspace = true
+edition.workspace = true
+description = "Virtual network interface backends for Dulkin"
+
+[dependencies]
+async-trait.workspace = true
+dulkin-proto.workspace = true
+thiserror.workspace = true
+tokio = { workspace = true, features = ["io-util", "sync"] }
+
+[target.'cfg(unix)'.dependencies]
+libc.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+wintun.workspace = true

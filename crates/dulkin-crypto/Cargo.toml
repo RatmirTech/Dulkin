@@ -1,0 +1,15 @@
+[package]
+name = "dulkin-crypto"
+version.workspace = true
+edition.workspace = true
+description = "Cryptographic channels of the Dulkin protocol"
+
+[dependencies]
+dulkin-proto.workspace = true
+hex.workspace = true
+postcard.workspace = true
+rand.workspace = true
+snow.workspace = true
+thiserror.workspace = true
+x25519-dalek.workspace = true
+zeroize.workspace = true

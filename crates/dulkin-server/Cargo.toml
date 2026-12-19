@@ -1,0 +1,15 @@
+[package]
+name = "dulkin-server"
+version.workspace = true
+edition.workspace = true
+description = "Dulkin rendezvous server: rooms, virtual address leases, presence and relay"
+
+[dependencies]
+dulkin-crypto.workspace = true
+dulkin-proto.workspace = true
+sha2.workspace = true
+subtle.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+tracing.workspace = true
