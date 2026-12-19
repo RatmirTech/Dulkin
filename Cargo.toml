@@ -1,0 +1,34 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+anyhow = "1"
+async-trait = "0.1"
+clap = { version = "4", features = ["derive"] }
+dirs = "7"
+dulkin-client = { path = "crates/dulkin-client" }
+dulkin-crypto = { path = "crates/dulkin-crypto" }
+dulkin-proto = { path = "crates/dulkin-proto" }
+dulkin-server = { path = "crates/dulkin-server" }
+dulkin-tun = { path = "crates/dulkin-tun" }
+hex = "0.4"
+libc = "0.2"
+postcard = { version = "1", features = ["alloc"] }
+rand = "0.9"
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+snow = "0.10"
+subtle = "2"
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+tokio-util = "0.7"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+wintun = "0.5"
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+zeroize = { version = "1", features = ["derive"] }

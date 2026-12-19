@@ -1,0 +1,13 @@
+[package]
+name = "dulkin-proto"
+version.workspace = true
+edition.workspace = true
+description = "Wire format of the Dulkin virtual LAN protocol"
+
+[dependencies]
+hex.workspace = true
+postcard.workspace = true
+serde.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+tokio = { workspace = true, features = ["io-util"] }
